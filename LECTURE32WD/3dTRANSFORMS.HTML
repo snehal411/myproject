@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css 3d transforms</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            height:100%;
+            width:100%;
+
+
+        }
+        .conatiner{
+            background-color: bisque;
+            padding:5rem;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap:1rem;
+
+            
+        }
+        .item{
+
+            height:150px;
+            width:150px;
+            background-color: rgb(197, 37, 122);
+            border:3px solid black;
+
+        }
+        #RotateX:hover{
+            transform:RotateX(45deg)
+        }
+        #RotateY:hover{
+            transform:RotateY(45deg)
+        }
+         #RotateZ:hover{
+            transform:RotateZ(45deg)
+        }
+        #TranslateX:hover{
+            transform: TranslateX(100px);
+
+        }
+        #TranslateY:hover{
+            transform: TranslateY(100px);
+
+        }
+        /* heree perspecctive is seted for the viewing */
+        #TranslateZ:hover{
+            transform:perspective(300px) TranslateZ(100px);
+
+        }
+        #ScaleX:hover{
+            transform:ScaleX(1.5);
+        }
+         #ScaleY:hover{
+            transform:ScaleY(1.5);
+            /* transform: skewX(30deg); */
+        }
+         #ScaleZ:hover{
+            /* transform:perspective(300px) scale(5) ScaleZ(1.5); */
+            transform:perspective(100px) scale(4) rotateY(30deg);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="conatiner">
+        <div class="item" id="RotateX">RotateX</div>
+        <div class="item" id="RotateY">RotateY</div>
+        <div class="item" id="RotateZ">RotateZ</div>
+        <div class="item" id="TranslateX">TranslateX</div>
+        <div class="item" id="TranslateY">TranslateY</div>
+        <div class="item" id="TranslateZ">TranslateZ</div>
+        <div class="item" id="ScaleX">ScaleX</div>
+        <div class="item" id="ScaleY">ScaleY</div>
+        <div class="item" id="ScaleZ">ScaleZ</div>
+    </div>
+</body>
+</html>

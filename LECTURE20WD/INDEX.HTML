@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: rgb(23, 179, 179);
+            border:2px solid black;
+            margin:2px;
+            padding:2px;
+            display: flex;
+            flex-direction:row;
+            /* flex wrap used when the size of the container may big or small but the size of the boxes ramains same ,or they gies in next line */
+          /* flex-wrap: wrap; */
+          /* used to adjust the position of the boxes. */
+          justify-content:center;
+          /* THESE BOX SHRINKS FASTER THAN THE OTHER BOXES */
+          flex-shrink:D ;
+          
+
+        }
+        .box{
+            height:200px;
+            width:200px;
+            border:3px solid yellow;
+            margin:2px;
+            padding:2px;
+            display: flex;
+            /* used to work across cros axes */
+            align-items: end;
+            /* ued to shift hte content */
+            align-content: start;
+           
+            
+
+        }
+        #box1{
+            background-color: blue;
+            order:600;
+             /* it increases the speed of the box of growing */
+            flex-grow: A;
+            /* ued to set the dimention of the boxes */
+            flex-basis: 400px;
+/* used to align the boxes in the container */
+            align-self: center;
+
+        }
+        #box2{
+background-color: blueviolet;
+        }
+        #box3{
+            background-color: brown;
+
+        }
+        #box4{
+
+            background-color: rgb(189, 22, 125);
+            order:-1;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box" id="box1">A</div>
+    <div class="box" id="box2">B</div>
+    <div class="box" id="box3">C</div>
+    <div class="box" id="box4">D</div>
+</div>
+</body>
+</html>
