@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+
+            border:1px solid blue;
+        }
+        .container{
+            position:relative;
+            height:800px;
+            background-color: beige;
+        }
+        img{
+            margin-left:100px;
+        }
+        .image2{
+            /* relative positioning */
+            position: relative;
+            top: 100px;
+            left:200px;
+        }
+        .image3{
+            position:fixed;
+
+        }
+        .image4{
+            position:sticky;
+            top:200px;    
+        }
+        .bbox{
+            background-color: aquamarine;
+            height:300px;
+
+        }
+    </style>
+</head>
+<body>
+    <div
+     class="container">
+    <img src="img"
+     alt="new image">
+     width:200px;
+     height:300px;
+
+     <img 
+     src="img"
+     alt="new image">
+     width:200px;
+     height:300px;
+     class="image2"
+     />
+
+      <img 
+     src="img"
+     alt="new image">
+     width:200px;
+     height:300px;
+     class="image3"
+     />
+
+     <img 
+     src="img"
+     alt="new image">
+     width:200px;
+     height:300px;
+     class="image4"
+     />
+    </div>
+    <div class="bbox"></div>
+</body>
+</html>

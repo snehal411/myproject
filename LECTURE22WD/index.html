@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: beige;
+            height:650px;
+            border:5px solid green;
+            display:flex;
+            justify-content: center;
+            align-items:center;
+
+        }
+        .box{
+            background-color: aquamarine;
+            height:340;
+            width:140;
+            border:4px solid blue;
+            margin:5px;
+            padding:5px;
+            /* thre is +ve & -ve blurr shadow may occur */
+            /* box-shadow: 10px 15px yellow; */
+
+            /* blurr shadow,there is no -ve blur shadow */
+            /* box-shadow: 30px 45px 30px gold; */
+
+            /* spread shadow */
+            /* box-shadow: 20px 30px 27px 40px rgb(196, 41, 129); */
+
+            /* to convert direction of shadow from outside to inside(use inset) */
+            /* box-shadow: inset 20px 30px 27px 40px rgb(196, 41, 129); */
+
+            /* to aaply multiple shadows */
+            /* box-shadow: 10px 20px red, 10px 20px green; */
+
+
+        }
+        #head1{
+            /* ued to add text shadow */
+            text-shadow: 2px 3px 2px rgb(14, 141, 41);
+         
+            /* ued to add /show whole shadow below */
+            text-shadow: rgb(175, 9, 92) 12px 13px 2px;
+
+            text-shadow: white 12px 13px;
+
+            /* to show by default color of the shadow */
+            text-shadow: 12px 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="logo.svg">
+            <h2 id="head1">welcome to my office </h2>
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet, sed sequi voluptate nihil laboriosam, quas harum eum delectus qui accusamus excepturi deserunt aliquam debitis quaerat dolorem id, in voluptas quod quidem doloremque. Eius laborum, ad rerum voluptates vero sapiente debitis facere inventore quas minima nobis blanditiis nulla nisi temporibus quibusdam.
+
+            </p>
+        </div>
+    </div>
+</body>
+</html>

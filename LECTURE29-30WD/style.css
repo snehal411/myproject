@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.body{
+    height:100%;
+    width:100%;
+
+}
+.container{
+    max-width: 85vw;
+    padding:2rem 1rem;
+    margin:0 auto;
+
+}
+.a{
+
+    text-decoration: none;
+}
+
+headercontainer{
+    margin-bottom: 2.8rem;
+}
+.headertitle{
+    margin-bottom: 1rem;
+    font-size: 1.7rem;
+    line-height: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.image{
+    height:300px;
+    width:300px;
+}
+/* .authorcontainer .img{
+     height:300px;
+    width:300px;
+} */
+
+.headerdesc{
+    max-width: 568px;
+    text-align: center;
+    color: rgba(183, 16, 16, 0.638);
+    margin:0 auto;
+}
+
+.maincontainer{
+    display:grid;
+    gap:1.5rem;
+    grid-template-columns: repeat(1,1fr);
+}
+@media (min-width:935px){
+
+   .maincontainer{
+     grid-template-columns: repeat(2,1fr);
+   }
+}
+
+@media (min-width:1380px){
+
+   .maincontainer{
+     grid-template-columns: repeat(3,1fr);
+   }
+}
+@media (min-width:1600px){
+
+   .maincontainer{
+     grid-template-columns: repeat(4,1fr);
+   }
+}
+.cardcontainer{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 2px;
+}
+
+.cardimagecontainer{
+    position: relative;
+    overflow:hidden;
+    height:16rem;
+
+}
+@media (min-width:768px){
+    .cardimagecontainer{
+
+        height:16rem;
+    }
+}
+.cardimage{
+    object-fit: cover;
+    object-position: center;
+    position:absolute;
+    height:100%;
+    width:100%;
+}
+.cardtitlecontainer{
+    display: flex;
+    flex-direction: column;
+    padding:1.5rem;
+    
+}
+.cardcontainer:hover .cardimage{
+      transform:scale(1.1);
+      transition-duration: 200ms;
+}
+
+.cardtitle{
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+    margin-bottom: 0.3rem;
+    color:black
+    
+}
+
+.cardtitleanchor:hover .cardtitle{
+    color:blueviolet
+}
+.carddesc{
+    color:black;
+    font-size: 1rem;
+
+}
+.cardfootercontainer{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding:1.5rem;
+}
+
+.authorcontainer{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    gap:1rem;
+
+
+}
+.authoravtarcontainer{
+    height:2.5rem;
+    width:2.5rem;
+    overflow:hidden;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+.authorinfoicontainer{
+    display: flex;
+    flex-direction: column;
+}
+.authorname{
+
+    color: rgb(54, 62, 174);
+}
+.authordate{
+
+    color: rgb(46, 43, 43);
+}
+.cardtagcontainer{
+
+    font-size: 0.9rem;
+    border:1px solid black;
+
+    border-radius:2px;
+    line-height: 1.3rem;
+    padding:0.25rem 0.5rem;
+    color:grey;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations learning</title>
+  <style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    .container{
+        width:100vw;
+        height:100vh;
+        background-color: beige;
+        border:5px solid black;
+
+    }
+    .box{
+        width:350px;
+        height:80px;
+        background-color: blue;
+        border-radius: 10px;
+        border:3px colid rgb(151, 180, 70);
+        margin:10px;
+        padding:3px;
+        position: relative;
+        /* animation-name: rightmovement;
+        animation-duration: 5s;
+        animation-iteration-count: 50;
+        animation-delay: 2s; */
+        /* animation: linear; */
+        /* bezier curve used to manage speed of the animation */
+        /* animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        animation-direction: alternate-reverse; */
+        /* used to stop after last iteration */
+        /* animation-fill-mode: forwards; */
+
+        /*used to write whole code in shhorter form/keeywords
+         @keyframes duration|easing_function|delay|iteration_count|direction|fill_mode|play_state|name */
+         animation:5s linaer 1s infinite alternate none running rightmovement;
+
+
+    }
+    @keyframes rightmovement{
+        from{
+         top:680;
+         left:1350;
+        }
+        to{
+         top:680px;
+         left:0px;
+        }
+    }
+    #box2{
+         width:300px;
+        height:300px;
+        background-color: blue;
+        border-radius: 10px;
+        border:3px solid rgb(151, 180, 70);
+        margin:10px;
+        
+        position: relative;
+        /* ease-in =ttiming funtion */
+         animation:5s ease-in 1s infinite alternate none running leftmovement;
+    }
+    #circle{
+          width:100px;
+        height:100px;
+        background-color: blue;
+        border-radius: 10px;
+        border:3px solid rgb(151, 180, 70);
+        margin:10px;
+        
+        position: relative;
+        top: 340px;
+        left:675px;
+        animation:10s ease-in-out 0s infinite alternate-reverse none running circlemovement;}
+          @keyframes circlemovement{
+       0% {
+        top: 1%;
+        left: 5%;
+        } 
+        30%{
+         top: 5%;
+        left:90%px;
+
+        }
+        60%{    
+        top: 70%;
+        left:10%;
+
+        }
+        100%{   
+        top: 75%;
+        left:90%;
+
+        }
+    }
+    
+  </style>
+</head>
+<body>
+    <div class="container">
+
+    
+    <div class="box">
+         </div>
+        <div id="box2">
+
+        </div>
+        <div id="circle">
+
+   
+
+    </div>
+     </div>
+</body>
+</html>
